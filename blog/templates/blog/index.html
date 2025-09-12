@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}MY BLOG {% endblock %}
+
+{% block css_files%}
+<link rel="stylesheet" href="{% static 'blog/post.css' %}" />
+<link rel="stylesheet" href="{% static 'blog/index.css' %}" />
+{% endblock %}  
+
+{% block content %}
+
+
+   <section id="welcome">
+    <header>
+        <img src="{% static "blog/images/mah.png" %}" alt="VG Author of this Blog" />
+        <h2> Vaibhav ka Blog</h2>
+    </header>
+    <p>Welcome to my blog where I share my thoughts on various topics including technology, programming, and life experiences. Stay tuned for regular updates!</p>
+   </section>
+
+   <section id="latest-posts">
+    <h2>My Latest Posts</h2>
+    <ul>
+        {% for post in posts%}
+      {% include "blog/include/post.html" %}
+      {% endfor %}
+
+    </ul>
+</section> 
+
+<section id="about-me">
+<h2>About Me</h2>
+<p>Hi, I'm VG, a passionate blogger and tech enthusiast. I love sharing my knowledge
+    and experiences with the world. When I'm not blogging,  
+    you can find me hiking, coding, or reading a good book.</p>  
+<p2>
+    Feel free to connect with me on social media or drop me an email. I look forward to hearing from you!
+</p2>
+</section>
+    {% endblock%}
+

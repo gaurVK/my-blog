@@ -1,0 +1,81 @@
+body {
+  background-color: #d26464;
+}
+
+#main-navigation {
+  background-color: #390281;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+#summary {
+  margin: 8rem auto 3rem auto;
+  padding: 2rem;
+  width: 90%;
+  max-width: 90rem;
+  border-radius: 16px;
+  background-color: #9fb9bb;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  height: 22rem;
+}
+
+#summary h2 {
+  position: absolute;
+  font-size: 4.5;
+  margin-bottom: 0.25;
+  top: 50%; 
+ 
+
+  color: rgb(14, 7, 7);
+  font-size: 4.5rem;
+}
+
+#summary article {
+  position: absolute;
+  top: 2rem;
+  right: 3rem;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  text-align: right;
+  color: rgb(13, 26, 18);
+}
+
+#summary article img {
+  width: 12rem;
+  height: 12rem;
+  border-radius: 12px;
+  transform: rotateZ(5deg);
+  border: 5px solid rgb(255, 255, 255);
+  margin-bottom: 1rem;
+}
+
+#summary address {
+  font-weight: bold;
+}
+#summary a {
+  text-decoration: none;
+  color: rgb(4, 13, 17);
+}
+
+#summary time {
+  font-weight: bold;
+} 
+
+main {
+  width: 90%;
+  max-width: 90rem;
+  margin: 3rem auto;
+  background-color: rgb(209, 73, 137);
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+#tag {
+  margin-bottom: 1rem;  
+  color:#d26464
+  padding: 0.5rem 1 rem;
+  border-radius: 8px;
+  
+
+
+}
